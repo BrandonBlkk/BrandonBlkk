@@ -5,7 +5,7 @@ A passionate and motivated aspiring Web Developer with a strong interest in back
 Enjoy building reliable web applications, solving bugs, and continuously improving coding skills.  
 Currently focused on Node/Express while strengthening full-stack fundamentals.
 
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://brandondevme.vercel.app)
+[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://brandondevme.com)
 
 * 🌍  I'm based in London, United Kingdom
 * ✉️  You can contact me at [kyawzayartun0526@gmail.com](mailto:kyawzayartun0526@gmail.com)
