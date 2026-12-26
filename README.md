@@ -1,5 +1,5 @@
 # Hi, I'm Kyaw Zayar Tun 👋
-**Junior Full-Stack Developer | JavaScript, React**
+**Junior Full-Stack Developer | PHP, Laravel, JavaScript, React**
 
 I build full-stack web applications, from database design to user interface. I hold a First Class BSc (Hons) in Computing from the University of Greenwich and am studying for an MSc in Computer Science at Aston University. I'm currently learning Node.js and Express.
 
